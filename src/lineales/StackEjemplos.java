@@ -87,10 +87,16 @@ public class StackEjemplos {
             }
             if(x == ')' || x == ']' || x == '}'){
                 char u = s.pop();
-                if()
+                if((x == ')' && u != '(')|| 
+                (x == ']' && u != '[') ||
+                (x == '}' && u != '{')){
+                System.out.println(false);
+                return;
+                }
             }
 
         }
+        System.out.println(s.isEmpty());
     
             
 }
